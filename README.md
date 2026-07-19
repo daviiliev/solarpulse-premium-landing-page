@@ -28,7 +28,7 @@ A premium photovoltaic landing page designed for modern solar companies. The pro
 
 ## 🚀 Live Demo
 
-https://YOUR_USERNAME.github.io/solarpulse-intelligent-energy-solutions/
+(https://daviiliev.github.io/solarpulse-premium-landing-page/)
 
 ## 🎯 Purpose
 
